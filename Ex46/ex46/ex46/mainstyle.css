@@ -1,0 +1,76 @@
+html,body{
+    background-color: rgb(255, 210, 174);
+    margin: 0;
+}
+header{
+    background-color: rgb(255, 209, 172);
+    text-align: center;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+}
+.title{
+    background-color: beige;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 5px;
+    padding-bottom: 0;
+    border: 2px solid rgb(168, 167, 167);
+    
+}
+
+.title a:hover{
+    color: rgb(243, 44, 93);
+}
+
+.menu{
+    float: right;
+    margin: 10px;
+    background-color: lightgreen;
+    width: 15%;
+    height: auto;
+    text-align: justify;
+    padding-left:30px;
+    padding-right: 10px;
+}
+
+.menu h3, h4{
+    color: rgb(214, 49, 247);
+    line-height: 20px;
+    margin-top: 10px;
+    padding: 0;
+    }
+
+.menu ul{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.menu a{
+    color: blue ;
+}
+.menu a:hover{
+    color: red;
+    cursor: pointer;
+}
+
+.content{
+    margin-left: 10px;
+    margin-right: 20px;
+    padding: 10px;
+}
+
+.content h2{
+    color: rgb(121, 5, 231);
+}
+
+.float--right{
+    float: right;
+    padding: 5px;
+}
+
+.float--left{
+    float: left;
+    padding: 5px;
+}
